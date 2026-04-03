@@ -7,7 +7,7 @@
 // ============================================================
 
 const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions'
-const MODEL = 'qwen/qwen3-coder:free'
+const MODEL = 'qwen/qwen3-235b-a22b:free'
 
 const SYSTEM_PROMPT = `Tu es un expert senior en intelligence concurrentielle, 
 spécialisé dans le secteur des boissons et FMCG en Afrique de l'Ouest, 
